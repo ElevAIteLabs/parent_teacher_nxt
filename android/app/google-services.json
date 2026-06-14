@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "227123619339",
+    "project_id": "nxtschool-69001",
+    "storage_bucket": "nxtschool-69001.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227123619339:android:b722f0d44c68fcf178490e",
+        "android_client_info": {
+          "package_name": "com.elevatecodetech.nxtSchoolParent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJKVR1CumIC0_tupBEiF456u_fdKhEwkw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227123619339:android:4775c6cfe55bf45878490e",
+        "android_client_info": {
+          "package_name": "com.nxtschool.driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJKVR1CumIC0_tupBEiF456u_fdKhEwkw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227123619339:android:e5525b82d84487db78490e",
+        "android_client_info": {
+          "package_name": "com.nxtschoolbus.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJKVR1CumIC0_tupBEiF456u_fdKhEwkw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227123619339:android:875fb3fb1f1c7e9c78490e",
+        "android_client_info": {
+          "package_name": "com.nxtschoolhostel.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJKVR1CumIC0_tupBEiF456u_fdKhEwkw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227123619339:android:96bc46e58cb72b0678490e",
+        "android_client_info": {
+          "package_name": "com.nxtschoolparent.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJKVR1CumIC0_tupBEiF456u_fdKhEwkw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

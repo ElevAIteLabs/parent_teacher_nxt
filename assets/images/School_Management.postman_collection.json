@@ -1,0 +1,3284 @@
+{
+	"info": {
+		"_postman_id": "2688bfed-70b0-4971-a46b-9cb92b7c76ae",
+		"name": "School Management",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "13172422"
+	},
+	"item": [
+		{
+			"name": "Bus Co Ordinator",
+			"item": [
+				{
+					"name": "send otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "9494472630",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/bus-co-ordinator/send-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-co-ordinator",
+								"send-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Verify Otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "9494472630",
+									"type": "text"
+								},
+								{
+									"key": "session_code",
+									"value": "4d136d69-5096-45f5-883d-36a3a57181d4",
+									"type": "text"
+								},
+								{
+									"key": "otp_code",
+									"value": "9479",
+									"type": "text"
+								},
+								{
+									"key": "device_token",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "device_type",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/bus-co-ordinator/verify-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-co-ordinator",
+								"verify-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "view-profile",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-co-ordinator/view-profile?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-co-ordinator",
+								"view-profile"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "my-campus",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-co-ordinator/my-campus?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-co-ordinator",
+								"my-campus"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "all-bus-details",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "page",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "campus_id",
+									"value": "10",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/bus-co-ordinator/all-bus-details?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-co-ordinator",
+								"all-bus-details"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "count-of-bus-students",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-co-ordinator/count-of-bus-students?auth_code={{auth_code}}&campus_id=1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-co-ordinator",
+								"count-of-bus-students"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "campus_id",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "bus-details-by-id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-co-ordinator/bus-details-by-id?auth_code={{auth_code}}&bus_id=17",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-co-ordinator",
+								"bus-details-by-id"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "bus_id",
+									"value": "17"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "bus-route",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-co-ordinator/bus-route?auth_code={{auth_code}}&bus_id=17",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-co-ordinator",
+								"bus-route"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "bus_id",
+									"value": "17"
+								},
+								{
+									"key": "startDate",
+									"value": "2022-11-09 00:00:00",
+									"disabled": true
+								},
+								{
+									"key": "endDate",
+									"value": "2022-11-09 23:59:59",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-details-of-bus",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-co-ordinator/student-details-of-bus?auth_code={{auth_code}}&bus_id=17",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-co-ordinator",
+								"student-details-of-bus"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "bus_id",
+									"value": "17"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-bus-absent-present",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-co-ordinator/student-bus-absent-present?auth_code={{auth_code}}&bus_id=17&start=2022-11-09 00:00:00&end=2022-11-09 23:59:59",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-co-ordinator",
+								"student-bus-absent-present"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "bus_id",
+									"value": "17"
+								},
+								{
+									"key": "start",
+									"value": "2022-11-09 00:00:00"
+								},
+								{
+									"key": "end",
+									"value": "2022-11-09 23:59:59"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Agent",
+			"item": [
+				{
+					"name": "send otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "6300565084",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/agent/send-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"agent",
+								"send-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Verify Otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "8247832263",
+									"type": "text"
+								},
+								{
+									"key": "session_code",
+									"value": "336dd821-8f48-41bd-923a-70bf67dbbf5f",
+									"type": "text"
+								},
+								{
+									"key": "otp_code",
+									"value": "8217",
+									"type": "text"
+								},
+								{
+									"key": "device_token",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "device_type",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/agent/verify-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"agent",
+								"verify-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-class",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/agent/student-class?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"agent",
+								"student-class"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "special-courses",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/agent/special-courses?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"agent",
+								"special-courses"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-registration",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_name",
+									"value": "sss",
+									"type": "text"
+								},
+								{
+									"key": "gender",
+									"value": "M",
+									"type": "text"
+								},
+								{
+									"key": "date_of_birth",
+									"value": "24/10/8888",
+									"type": "text"
+								},
+								{
+									"key": "name_of_the_parent",
+									"value": "ss",
+									"type": "text"
+								},
+								{
+									"key": "previous_school_name",
+									"value": "sss",
+									"type": "text"
+								},
+								{
+									"key": "previous_school_address",
+									"value": "ssss",
+									"type": "text"
+								},
+								{
+									"key": "student_class_id",
+									"value": "19",
+									"type": "text"
+								},
+								{
+									"key": "hostal_is_required",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "bus_transport_required",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "phone_number",
+									"value": "9848012345",
+									"type": "text"
+								},
+								{
+									"key": "verified_phone",
+									"value": "true",
+									"type": "text"
+								},
+								{
+									"key": "special_courses_id",
+									"value": "17",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/agent/student-registration?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"agent",
+								"student-registration"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "verify-student-phone",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "session_code",
+									"value": "91a33ccd-d329-4d9d-881a-6503d7a22646",
+									"type": "text"
+								},
+								{
+									"key": "otp_code",
+									"value": "779314",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/agent/verify-student-phone?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"agent",
+								"verify-student-phone"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "my-admits",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "page",
+									"value": "0",
+									"type": "text"
+								},
+								{
+									"key": "start_date",
+									"value": "2022-10-19 00:00:00",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "end_date",
+									"value": "2022-10-19 23:59:59",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "search",
+									"value": "krishikaa",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "status",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/agent/my-admits?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"agent",
+								"my-admits"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update-latLng",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "lat",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "lng",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/agent/update-lat-lng?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"agent",
+								"update-lat-lng"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "pay-now",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "129",
+									"type": "text"
+								},
+								{
+									"key": "razorpay_payment_id",
+									"value": "pay_KdyExyf6SE96UD",
+									"type": "text"
+								},
+								{
+									"key": "razorpay_order_id",
+									"value": "order_KeENjB4ex0Lm5l",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/agent/pay-now?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"agent",
+								"pay-now"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "view-profile",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/agent/view-profile?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"agent",
+								"view-profile"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create-payment",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/payment/create-payment?auth_code={{auth_code}}&amount=200&sid=26",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"payment",
+								"create-payment"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "amount",
+									"value": "200"
+								},
+								{
+									"key": "sid",
+									"value": "26"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "verify-payment",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "razorpay_payment_id",
+									"value": "pay_KdyCwXUKtfOQlO",
+									"type": "text"
+								},
+								{
+									"key": "razorpay_order_id",
+									"value": "order_KdyCdgUEhP0ty4",
+									"type": "text"
+								},
+								{
+									"key": "amount",
+									"value": "20",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/payment/verify-payment?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"payment",
+								"verify-payment"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "manual-pay-now",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "utr_number",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "payment_receipt",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/agent/manual-pay-now?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"agent",
+								"manual-pay-now"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Accountant",
+			"item": [
+				{
+					"name": "send otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "6300565084",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/accountant/send-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"accountant",
+								"send-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Verify Otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "6300565084",
+									"type": "text"
+								},
+								{
+									"key": "session_code",
+									"value": "4da2943b-4fc9-41f2-a23c-f652d62d046e",
+									"type": "text"
+								},
+								{
+									"key": "otp_code",
+									"value": "455205",
+									"type": "text"
+								},
+								{
+									"key": "device_token",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "device_type",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/accountant/verify-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"accountant",
+								"verify-otp"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Bus Driver",
+			"item": [
+				{
+					"name": "send otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "7696457890",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/send-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"send-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Verify Otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "7696457890",
+									"type": "text"
+								},
+								{
+									"key": "session_code",
+									"value": "0eddc808-a796-474f-ba1b-97866b46fad5",
+									"type": "text"
+								},
+								{
+									"key": "otp_code",
+									"value": "7538",
+									"type": "text"
+								},
+								{
+									"key": "device_token",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "device_type",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/verify-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"verify-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "view-profile",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/view-profile?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"view-profile"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "driver-bus-details",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/driver-bus-details?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"driver-bus-details"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-details",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/student-details?auth_code={{auth_code}}&status",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"student-details"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "status",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "start-or-end-drive",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "start_drive",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "status_direction",
+									"value": "1",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/start-or-end-drive?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"start-or-end-drive"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "bus-route",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/bus-route?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"bus-route"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "reached",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/student-details-of-route?auth_code={{auth_code}}&bus_route_id=1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"student-details-of-route"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "bus_route_id",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "bus-status",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "current_location_lat",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "current_location_lng",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/bus-status?auth_code={{auth_code}}&status=2&bus_status_id=1151",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"bus-status"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "status",
+									"value": "2"
+								},
+								{
+									"key": "bus_status_id",
+									"value": "1151"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "bus-live-route",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/bus-live-route?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"bus-live-route"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-attendance-bus",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "34",
+									"type": "text"
+								},
+								{
+									"key": "status",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "unique_key",
+									"value": "47d375c9eb8b965e11bb4c8e931f61f3",
+									"type": "text"
+								},
+								{
+									"key": "route_id",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/student-attendance-bus?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"student-attendance-bus"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-details-of-route",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/student-details-of-route?auth_code={{auth_code}}&bus_route_id=37&unique_key=47d375c9eb8b965e11bb4c8e931f61f3",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"student-details-of-route"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "bus_route_id",
+									"value": "37"
+								},
+								{
+									"key": "unique_key",
+									"value": "47d375c9eb8b965e11bb4c8e931f61f3"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "bus-details-by-id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/bus-details-by-id?auth_code={{auth_code}}&bus_id=26",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"bus-details-by-id"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "bus_id",
+									"value": "26"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "end-drive",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/end-drive?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"end-drive"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-absent-present-list",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/student-absent-present-list?auth_code={{auth_code}}&status=0",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"student-absent-present-list"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "status",
+									"value": "0"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-details-of-route-absent",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/student-details-of-route-absent?auth_code={{auth_code}}&session_key=10534b5134a32502b79166ff290d6323",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"student-details-of-route-absent"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "session_key",
+									"value": "10534b5134a32502b79166ff290d6323"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "my-notifications",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "page",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/bus-driver/my-notifications?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-driver",
+								"my-notifications"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Parent",
+			"item": [
+				{
+					"name": "send otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "6300565084",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/send-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"send-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Verify Otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "6300565084",
+									"type": "text"
+								},
+								{
+									"key": "session_code",
+									"value": "5fc004ab-1875-48fd-93cc-3c3eaeba83ff",
+									"type": "text"
+								},
+								{
+									"key": "otp_code",
+									"value": "6263",
+									"type": "text"
+								},
+								{
+									"key": "device_token",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "device_type",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/verify-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"verify-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-details",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/parent/student-details?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"student-details"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-profile",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/student-profile?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"student-profile"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "parent-profile",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/parent/parent-profile?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"parent-profile"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "bus-route",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/parent/bus-route?auth_code={{auth_code}}&bus_id=17&startDate=2022-11-09 00:00:00&endDate=2022-11-09 23:59:59&student_id=29",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"bus-route"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "bus_id",
+									"value": "17"
+								},
+								{
+									"key": "startDate",
+									"value": "2022-11-09 00:00:00"
+								},
+								{
+									"key": "endDate",
+									"value": "2022-11-09 23:59:59"
+								},
+								{
+									"key": "student_id",
+									"value": "29"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "bus-details-by-id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/parent/bus-details-by-id?auth_code={{auth_code}}&bus_id=12",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"bus-details-by-id"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "bus_id",
+									"value": "12"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "bus-student-attendance",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/parent/bus-student-attendance?auth_code={{auth_code}}&bus_id=17&startDate=2022-11-11&student_id=27",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"bus-student-attendance"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "bus_id",
+									"value": "17"
+								},
+								{
+									"key": "startDate",
+									"value": "2022-11-11"
+								},
+								{
+									"key": "student_id",
+									"value": "27"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "total-and-balance-fee",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "42",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/total-and-balance-fee?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"total-and-balance-fee"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "fee-type",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "42",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/fee-type?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"fee-type"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "dairy-list",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "42",
+									"type": "text"
+								},
+								{
+									"key": "date",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "page",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/dairy-list?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"dairy-list"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "pay-fee",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "153",
+									"type": "text"
+								},
+								{
+									"key": "fee_structures_id",
+									"value": "16",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/pay-fee?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"pay-fee"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-class-time-table",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "163",
+									"type": "text"
+								},
+								{
+									"key": "date",
+									"value": "2023-5-22",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/student-class-time-table?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"student-class-time-table"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "pay-now",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "razorpay_order_id",
+									"value": "order_LAK3fVrPqAWJ8V",
+									"type": "text"
+								},
+								{
+									"key": "razorpay_payment_id",
+									"value": "pay_LAK4orvbX6yzPQ",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/pay-now?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"pay-now"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create-payment",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "amount",
+									"value": "20",
+									"type": "text"
+								},
+								{
+									"key": "pay_fees_id",
+									"value": "93",
+									"type": "text"
+								},
+								{
+									"key": "student_id",
+									"value": "111",
+									"type": "text"
+								},
+								{
+									"key": "remarks",
+									"value": "hello",
+									"type": "text"
+								},
+								{
+									"key": "payment_mode",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/create-payment?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"create-payment"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "fee-structure",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "42",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/fee-structure?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"fee-structure"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "fee-payment-history",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "58",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/fee-payment-history?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"fee-payment-history"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "download-fee-recept",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/parent/download-fee-recept?auth_code={{auth_code}}&id=22",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"download-fee-recept"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								},
+								{
+									"key": "id",
+									"value": "22"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "my-notifications",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "page",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/my-notifications?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"my-notifications"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "mark-as-complete",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_has_dairy_id",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/mark-as-complete?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"mark-as-complete"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "view-dairy",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_has_dairy_id",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/view-dairy?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"view-dairy"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "dairy-list",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "date",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "page",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/dairy-list?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"dairy-list"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "leave-types",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/leave-types?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"leave-types"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "leave-request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "leave_type_id",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "from_date",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "to_date",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "leave_reason",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "document",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/leave-request?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"leave-request"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get-class-teacher",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/get-class-teacher?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"get-class-teacher"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "leave-reports",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/leave-reports?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"leave-reports"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-class-attendance-list",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_id",
+									"value": "163",
+									"type": "text"
+								},
+								{
+									"key": "date",
+									"value": "2023-06-01",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/parent/student-class-attendance-list?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"parent",
+								"student-class-attendance-list"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Management",
+			"item": [
+				{
+					"name": "send otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "6300565084",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/management/send-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"management",
+								"send-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Verify Otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "6300565084",
+									"type": "text"
+								},
+								{
+									"key": "session_code",
+									"value": "4da2943b-4fc9-41f2-a23c-f652d62d046e",
+									"type": "text"
+								},
+								{
+									"key": "otp_code",
+									"value": "455205",
+									"type": "text"
+								},
+								{
+									"key": "device_token",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "device_type",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/management/verify-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"management",
+								"verify-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "view-profile",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/management/view-profile?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"management",
+								"view-profile"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "bus-details",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "page",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/bus-co-ordinator/bus-details?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"bus-co-ordinator",
+								"bus-details"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Teacher",
+			"item": [
+				{
+					"name": "send-otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "6300565084",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/send-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"send-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "verify-otp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "contact_no",
+									"value": "6300565084",
+									"type": "text"
+								},
+								{
+									"key": "session_code",
+									"value": "5fc004ab-1875-48fd-93cc-3c3eaeba83ff",
+									"type": "text"
+								},
+								{
+									"key": "otp_code",
+									"value": "6263",
+									"type": "text"
+								},
+								{
+									"key": "device_token",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "device_type",
+									"value": "2",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/verify-otp",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"verify-otp"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "teacher-profile",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/teacher/teacher-profile?auth_code={{auth_code}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"teacher-profile"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "time-table",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "date",
+									"value": "2023-6-1",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/time-table?auth_code={{auth_code_teacher}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"time-table"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code_teacher}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "check-dairy",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "id",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/check-dairy?auth_code={{auth_code_teacher}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"check-dairy"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code_teacher}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "write-dairy",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "dairy",
+									"value": "hello",
+									"type": "text"
+								},
+								{
+									"key": "remarks",
+									"value": "test",
+									"type": "text"
+								},
+								{
+									"key": "submission_date",
+									"value": "2025-10-24",
+									"type": "text"
+								},
+								{
+									"key": "document",
+									"value": "https://images.theconversation.com/files/45159/original/rptgtpxd-1396254731.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=1356&h=668&fit=crop",
+									"type": "text"
+								},
+								{
+									"key": "subject_timetable_id",
+									"value": "82",
+									"type": "text"
+								},
+								{
+									"key": "send_all",
+									"value": "true",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/write-dairy?auth_code={{auth_code_teacher}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"write-dairy"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code_teacher}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-class-attendance-start",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "subject_timetable_id",
+									"value": "82",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/student-class-attendance-start?auth_code={{auth_code_teacher}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"student-class-attendance-start"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code_teacher}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "class-and-section",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/class-and-section?auth_code={{auth_code_teacher}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"class-and-section"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code_teacher}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "logout",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/logout?auth_code={{auth_code_teacher}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"logout"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code_teacher}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "student-class-attendance-list",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "subject_timetable_id",
+									"value": "82",
+									"type": "text"
+								},
+								{
+									"key": "search",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "status",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "class_id",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "section_id",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/student-class-attendance-list?auth_code={{auth_code_teacher}}&sort",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"student-class-attendance-list"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code_teacher}}"
+								},
+								{
+									"key": "sort",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "daily-attendance",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "student_class_attendance_id",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "status",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/daily-attendance?auth_code={{auth_code_teacher}}&sort",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"daily-attendance"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code_teacher}}"
+								},
+								{
+									"key": "sort",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "submit-day-attendance",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "json_data",
+									"value": "[{\"student_class_attendance_id\": 52, \"status\": 1},\n{\"student_class_attendance_id\": 51, \"status\": 2} ]",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/submit-day-attendance?auth_code=musryjBHGa3CAXonbMuqr5zI5YSWo9Ly",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"submit-day-attendance"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "musryjBHGa3CAXonbMuqr5zI5YSWo9Ly"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "accept-leave-request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "leave_requests_id",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/accept-leave-request?auth_code={{auth_code_teacher}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"accept-leave-request"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code_teacher}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "reject-leave-request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "leave_requests_id",
+									"value": "",
+									"type": "text"
+								},
+								{
+									"key": "rejection_reason",
+									"value": "",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/reject-leave-request?auth_code={{auth_code_teacher}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"reject-leave-request"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code_teacher}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "next-class",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/next-class?auth_code={{auth_code_teacher}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"next-class"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code_teacher}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "leave-requests",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{baseUrl}}/teacher/leave-requests?auth_code={{auth_code_teacher}}",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"teacher",
+								"leave-requests"
+							],
+							"query": [
+								{
+									"key": "auth_code",
+									"value": "{{auth_code_teacher}}"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "https://tracking.anxion.co.in/api",
+			"type": "string"
+		},
+		{
+			"key": "auth_code",
+			"value": "BeBI0u7HjkCCtpcooInq7k8aJXbxMkH4",
+			"type": "string"
+		},
+		{
+			"key": "auth_code_teacher",
+			"value": "tbgmEDTSSAr4kz0slAmXREdyOIU5Zejm",
+			"type": "string"
+		}
+	]
+}
